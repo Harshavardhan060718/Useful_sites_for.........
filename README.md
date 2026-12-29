@@ -15,6 +15,8 @@ https://www.notion.so/chat?t=32d32dfc4b1780ffa60e00a98d1df7d6&wfv=chat -> Notion
 
 HuggingFace.com -> Opensource Ai models (ML,NLP,CV)
 
+https://www.lobbyclip.com/ -> LobbyClip: two-photo duo clips for friends, couples or pets; video generation is paid, while separate photo-layout previews and PNG downloads are free without signup.
+
 Runway Ml (Ai video editing and generation)
 
 https://teachablemachine.withgoogle.com/ ->(Train Ml models without coding )
